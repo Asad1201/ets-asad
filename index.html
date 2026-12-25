@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ETS ASAD — Spécialiste des plateformes fiscales de la DGI | Maroua & tout le Cameroun</title>
+<meta name="description" content="ETS ASAD accompagne entreprises et particuliers sur les plateformes de la DGI : immatriculation (NIU), ACF, télédéclarations, DSF, mise en conformité. À Maroua et à distance partout au Cameroun. Outils gratuits : calculateur d'impôt et assistant fiscal.">
+<style>
+  :root{
+    --orange:#E06A1B; --orange-d:#c25a12; --ink:#1f2328; --muted:#5b636b;
+    --bg:#ffffff; --soft:#fbf4ee; --soft2:#FBE7D6; --line:#ececec; --green:#25D366;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:700;font-size:16px;cursor:pointer;transition:.15s;border:2px solid transparent}
+  .btn-wa{background:var(--green);color:#fff}
+  .btn-wa:hover{filter:brightness(.95)}
+  .btn-primary{background:var(--orange);color:#fff}
+  .btn-primary:hover{background:var(--orange-d)}
+  .btn-ghost{border:2px solid var(--orange);color:var(--orange);background:#fff}
+  .btn-ghost:hover{background:var(--soft2)}
+  .wa-ico{font-weight:700}
+
+  /* Header */
+  header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:50}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;flex-direction:column;line-height:1.1}
+  .brand b{font-size:22px;color:var(--orange);letter-spacing:.5px}
+  .brand span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .nav-links{display:none;gap:26px;font-weight:600;font-size:15px}
+  .nav-links a:hover{color:var(--orange)}
+  .nav .btn{padding:9px 16px;font-size:14px}
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg,#fff 0%,var(--soft2) 100%);padding:54px 0 48px}
+  .badge{display:inline-block;background:#fff;border:1px solid var(--orange);color:var(--orange);font-weight:700;font-size:13px;padding:6px 14px;border-radius:30px;margin-bottom:18px}
+  .hero h1{font-size:34px;line-height:1.2;letter-spacing:-.5px;margin-bottom:16px}
+  .hero h1 em{color:var(--orange);font-style:normal}
+  .hero p.lead{font-size:18px;color:var(--muted);max-width:640px;margin-bottom:26px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .trustline{margin-top:22px;font-size:14px;color:var(--muted)}
+  .trustline b{color:var(--ink)}
+
+  section{padding:52px 0}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto 36px}
+  .sec-head h2{font-size:27px;margin-bottom:10px}
+  .sec-head p{color:var(--muted);font-size:16px}
+  .kicker{color:var(--orange);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:13px;margin-bottom:8px}
+
+  /* Tools */
+  #outils{background:var(--soft)}
+  .tools{display:grid;grid-template-columns:1fr;gap:18px}
+  .tool{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(0,0,0,.03)}
+  .tool .ico{font-size:30px;margin-bottom:10px}
+  .tool h3{font-size:20px;margin-bottom:8px}
+  .tool p{color:var(--muted);margin-bottom:18px;flex:1}
+  .tool .tag{align-self:flex-start;background:var(--soft2);color:var(--orange-d);font-weight:700;font-size:12px;padding:4px 10px;border-radius:20px;margin-bottom:12px}
+
+  /* Services */
+  .grid{display:grid;grid-template-columns:1fr;gap:16px}
+  .card{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff}
+  .card .ico{font-size:24px}
+  .card h3{font-size:17px;margin:10px 0 6px}
+  .card p{color:var(--muted);font-size:15px}
+
+  /* Why */
+  #pourquoi{background:var(--soft)}
+  .why{display:grid;grid-template-columns:1fr;gap:16px}
+  .why .item{display:flex;gap:14px;align-items:flex-start}
+  .why .item .ico{font-size:22px;color:var(--orange);flex:none;width:30px}
+  .why .item h3{font-size:16px;margin-bottom:2px}
+  .why .item p{color:var(--muted);font-size:15px}
+
+  /* Content / verite */
+  .verite{background:var(--ink);color:#fff;border-radius:18px;padding:34px 26px;text-align:center}
+  .verite h2{color:#fff;font-size:24px;margin-bottom:10px}
+  .verite p{color:#d9dde1;max-width:620px;margin:0 auto 22px}
+
+  /* FAQ */
+  .faq details{border:1px solid var(--line);border-radius:12px;padding:4px 18px;margin-bottom:12px;background:#fff}
+  .faq summary{cursor:pointer;font-weight:700;padding:14px 0;font-size:16px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--orange);font-size:22px;font-weight:700}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{color:var(--muted);padding:0 0 16px}
+
+  /* Final CTA */
+  .final{background:linear-gradient(135deg,var(--orange),#f08a3e);color:#fff;text-align:center;border-radius:20px;padding:44px 24px}
+  .final h2{color:#fff;font-size:27px;margin-bottom:10px}
+  .final p{color:#fff;opacity:.95;margin-bottom:24px;font-size:17px}
+  .final .btn-wa{background:#fff;color:var(--orange-d)}
+
+  footer{background:#161a1d;color:#aeb6bd;padding:40px 0 30px;font-size:14px;margin-top:52px}
+  footer .cols{display:grid;grid-template-columns:1fr;gap:24px;margin-bottom:26px}
+  footer b{color:#fff;display:block;margin-bottom:8px;font-size:15px}
+  footer a:hover{color:#fff}
+  footer .fine{border-top:1px solid #2a2f33;padding-top:18px;color:#7d858c;font-size:13px}
+
+  @media(min-width:760px){
+    .nav-links{display:flex}
+    .hero h1{font-size:46px}
+    .tools{grid-template-columns:1fr 1fr}
+    .grid{grid-template-columns:1fr 1fr 1fr}
+    .why{grid-template-columns:1fr 1fr}
+    footer .cols{grid-template-columns:2fr 1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <b>ETS ASAD</b>
+      <span>Fiscalité &amp; plateformes DGI</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#outils">Outils gratuits</a>
+      <a href="#services">Services</a>
+      <a href="#pourquoi">Pourquoi nous</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/237678697836?text=Bonjour%20ETS%20ASAD%2C%20je%20vous%20contacte%20depuis%20votre%20site." target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">Maroua &amp; à distance dans tout le Cameroun</span>
+    <h1>Vos démarches fiscales, faites <em>correctement</em>, où que vous soyez.</h1>
+    <p class="lead">ETS ASAD est spécialiste des plateformes de la DGI (Harmony&nbsp;2, Fiscalis, GOVIN). Immatriculation, ACF, télédéclarations, DSF, mise en conformité : on s'en occupe pour vous, sur place ou à distance.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/237678697836?text=Bonjour%20ETS%20ASAD%2C%20j%27ai%20une%20demande%20fiscale." target="_blank" rel="noopener">Parler à un expert sur WhatsApp</a>
+      <a class="btn btn-ghost" href="#outils">Essayer nos outils gratuits</a>
+    </div>
+    <p class="trustline">Profil rare <b>informatique + fiscalité</b> · Formé aux procédures de la DGI · Déclarations montées, cohérentes et déposées dans les règles.</p>
+  </div>
+</section>
+
+<!-- OUTILS GRATUITS -->
+<section id="outils">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Outils gratuits</div>
+      <h2>Commencez par y voir clair, gratuitement</h2>
+      <p>Deux outils en ligne, sans inscription, pour estimer votre impôt et poser vos questions fiscales. Conçus et tenus à jour par ETS ASAD.</p>
+    </div>
+    <div class="tools">
+      <div class="tool">
+        <span class="tag">Gratuit · sans inscription</span>
+        <div class="ico">🧮</div>
+        <h3>Calculateur d'impôt</h3>
+        <p>Estimez en quelques secondes votre IGS ou votre impôt au réel à partir de votre chiffre d'affaires. Barème à jour de la loi de finances 2027.</p>
+        <a class="btn btn-primary" href="https://calculateur-impot-hpo783vejmjhrrpk9paiuw.streamlit.app/" target="_blank" rel="noopener">Ouvrir le calculateur →</a>
+      </div>
+      <div class="tool">
+        <span class="tag">Gratuit · sans inscription</span>
+        <div class="ico">💬</div>
+        <h3>Assistant Fiscal</h3>
+        <p>Posez vos questions fiscales (immatriculation, ACF, TVA, DSF…) et obtenez une réponse claire, sourcée sur la réglementation camerounaise.</p>
+        <a class="btn btn-primary" href="https://assistant-fiscal-jacz5t8zthjnfxlpyfsi7s.streamlit.app/" target="_blank" rel="noopener">Ouvrir l'assistant →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Nos services</div>
+      <h2>Tout ce qui passe par les plateformes de la DGI</h2>
+      <p>Un interlocuteur unique pour vos formalités fiscales, du plus simple au plus technique.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ico">🆔</div><h3>Immatriculation (NIU)</h3><p>Obtention de votre Numéro d'Identifiant Unique pour particulier, professionnel ou société.</p></div>
+      <div class="card"><div class="ico">✅</div><h3>Attestation de Conformité (ACF)</h3><p>Indispensable pour les marchés publics, appels d'offres et comptes bancaires pro. Valable 3 mois, on vous accompagne à chaque renouvellement.</p></div>
+      <div class="card"><div class="ico">📅</div><h3>Télédéclarations</h3><p>TVA, acomptes, IRPP, IS, RTS, taxe de séjour : déclarations mensuelles et annuelles déposées en temps voulu.</p></div>
+      <div class="card"><div class="ico">📊</div><h3>DSF (Déclaration Statistique et Fiscale)</h3><p>Montage complet et dépôt de votre DSF, états financiers cohérents, pour l'IGS comme pour le régime du réel.</p></div>
+      <div class="card"><div class="ico">🛠️</div><h3>Mise en conformité</h3><p>Vous avez pris du retard ou reçu une relance ? On régularise votre situation et on remet votre dossier d'aplomb.</p></div>
+      <div class="card"><div class="ico">🏦</div><h3>Montage de dossier de financement</h3><p>Prévisionnels, états financiers et dossier bancaire complet pour appuyer une demande de crédit.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI -->
+<section id="pourquoi">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Pourquoi ETS ASAD</div>
+      <h2>Le bon dossier, du premier coup</h2>
+      <p>La fiscalité camerounaise se dématérialise vite. Notre métier, c'est maîtriser les plateformes pour que vos démarches aboutissent.</p>
+    </div>
+    <div class="why">
+      <div class="item"><div class="ico">💻</div><div><h3>Spécialiste des plateformes DGI</h3><p>Harmony 2, Fiscalis, GOVIN : on connaît les procédures réelles, pas la théorie. Quand la DGI change ses outils, on suit.</p></div></div>
+      <div class="item"><div class="ico">🎓</div><div><h3>Profil hybride rare</h3><p>Informatique + fiscalité de terrain, et une formation aux procédures de la DGI. Un pont entre la technique et le métier.</p></div></div>
+      <div class="item"><div class="ico">🌍</div><div><h3>À distance, partout au Cameroun</h3><p>Grâce à la dématérialisation, vous n'avez pas besoin d'être à Maroua. On traite votre dossier où que vous soyez.</p></div></div>
+      <div class="item"><div class="ico">🤝</div><div><h3>Transparent, sans mauvaise surprise</h3><p>On vous dit la vérité sur votre situation avant de lancer, un devis clair, et on vous accompagne jusqu'au bout de la démarche.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VERITE / CONTENU -->
+<section>
+  <div class="wrap">
+    <div class="verite">
+      <h2>La vérité sur la fiscalité, sans jargon</h2>
+      <p>ATOM, Harmony 2, loi de finances 2027, facturation électronique… Beaucoup d'informations circulent, et toutes ne sont pas exactes. On publie régulièrement ce qui est vrai, ce qui ne marche pas encore, et ce que vous devez faire.</p>
+      <a class="btn btn-wa" href="https://wa.me/237678697836?text=Bonjour%20ETS%20ASAD%2C%20je%20veux%20suivre%20vos%20actualit%C3%A9s%20fiscales." target="_blank" rel="noopener">Recevoir nos points d'actu</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap" style="max-width:800px">
+    <div class="sec-head">
+      <div class="kicker">Questions fréquentes</div>
+      <h2>Vous vous demandez…</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Qu'est-ce que l'ACF et pourquoi expire-t-elle ?</summary><p>L'Attestation de Conformité Fiscale prouve que vous êtes en règle avec la DGI. Elle est exigée pour les marchés publics, les appels d'offres et l'ouverture d'un compte bancaire professionnel. Elle n'est valable que 3 mois : il faut donc la renouveler régulièrement, et nous nous en chargeons pour vous.</p></details>
+      <details><summary>Puis-je vous confier mon dossier à distance ?</summary><p>Oui. La plupart des démarches passent désormais par les plateformes en ligne de la DGI. Vous nous envoyez vos informations, nous traitons votre dossier, où que vous soyez au Cameroun.</p></details>
+      <details><summary>Je suis en retard sur mes déclarations. Que faire ?</summary><p>Ne laissez pas la situation s'aggraver (pénalités, taxation d'office). Contactez-nous : on fait le point sur votre situation réelle et on régularise dans les règles.</p></details>
+      <details><summary>Travaillez-vous avec les comptables ?</summary><p>Oui. De nombreux comptables nous confient la partie « plateformes DGI » de leurs dossiers. Nous sommes leur back-office technique, pas leur concurrent.</p></details>
+      <details><summary>Comment vous payer ?</summary><p>Espèces, Orange Money, MoMo ou virement. Pour les gros dossiers et les nouveaux clients, un acompte est demandé avant le lancement du travail.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section>
+  <div class="wrap">
+    <div class="final">
+      <h2>Une démarche fiscale à régler ?</h2>
+      <p>Décrivez-nous votre besoin sur WhatsApp. Réponse rapide, devis clair.</p>
+      <a class="btn btn-wa" href="https://wa.me/237678697836?text=Bonjour%20ETS%20ASAD%2C%20voici%20ma%20demande%20%3A" target="_blank" rel="noopener">💬 Écrire à ETS ASAD</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>ETS ASAD</b>
+        Spécialiste des plateformes fiscales de la DGI. Immatriculation, ACF, télédéclarations, DSF et mise en conformité, à Maroua et à distance partout au Cameroun.
+      </div>
+      <div>
+        <b>Services</b>
+        <a href="#services">Immatriculation (NIU)</a><br>
+        <a href="#services">ACF</a><br>
+        <a href="#services">Télédéclarations</a><br>
+        <a href="#services">DSF</a>
+      </div>
+      <div>
+        <b>Contact</b>
+        <a href="https://wa.me/237678697836" target="_blank" rel="noopener">WhatsApp : +237 678 697 836</a><br>
+        Maroua, Extrême-Nord, Cameroun
+      </div>
+    </div>
+    <div class="fine">
+      © 2026 ETS ASAD. Les outils en ligne sont fournis à titre informatif et ne remplacent pas un conseil fiscal personnalisé.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
