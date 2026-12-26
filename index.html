@@ -28,8 +28,8 @@
 
   /* Header */
   header{position:sticky;top:0;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:2px solid var(--line);z-index:50}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
-  .nav .logo{height:46px;width:auto}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:14px}
+  .nav .logo{height:54px;width:auto}
   .nav-links{display:none;gap:26px;font-weight:600;font-size:15px}
   .nav-links a:hover{color:var(--orange)}
   .nav .btn{padding:9px 16px;font-size:14px}
@@ -113,7 +113,7 @@
 
   @media(min-width:760px){
     .nav-links{display:flex}
-    .nav .logo{height:52px}
+    .nav .logo{height:66px}
     .hero h1{font-size:47px}
     .tools{grid-template-columns:1fr 1fr}
     .grid{grid-template-columns:1fr 1fr 1fr}
@@ -150,7 +150,7 @@
       <a class="btn btn-wa" href="https://wa.me/237678697836?text=Bonjour%20ETS%20ASAD%2C%20j%27ai%20une%20demande%20fiscale." target="_blank" rel="noopener">Parler à un expert sur WhatsApp</a>
       <a class="btn btn-ghost" href="#outils">Essayer nos outils gratuits</a>
     </div>
-    <p class="trustline">Profil rare <b>informatique + fiscalité</b> · Formé aux procédures de la DGI · Déclarations montées, cohérentes et déposées dans les règles.</p>
+    <p class="trustline">Profil rare <b>informatique + fiscalité</b> · <b>Formé au centre des impôts</b>, nous maîtrisons les procédures de la DGI de l'intérieur · Déclarations montées, cohérentes et déposées dans les règles.</p>
   </div>
 </section>
 
@@ -158,9 +158,9 @@
 <section id="outils">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">Outils gratuits</div>
-      <h2>Commencez par y voir clair, gratuitement</h2>
-      <p>Deux outils en ligne, sans inscription, pour estimer votre impôt et poser vos questions fiscales. Conçus et tenus à jour par ETS ASAD.</p>
+      <div class="kicker">Nos outils</div>
+      <h2>Y voir clair, en ligne</h2>
+      <p>Un calculateur d'impôt gratuit et sans inscription, et un assistant fiscal personnalisé sur demande. Conçus et tenus à jour par ETS ASAD.</p>
     </div>
     <div class="tools">
       <div class="tool">
@@ -171,11 +171,11 @@
         <a class="btn btn-primary" href="https://calculateur-impot-hpo783vejmjhrrpk9paiuw.streamlit.app/" target="_blank" rel="noopener">Ouvrir le calculateur →</a>
       </div>
       <div class="tool">
-        <span class="tag">Gratuit · sans inscription</span>
+        <span class="tag">Accès sur demande</span>
         <div class="ico">💬</div>
         <h3>Assistant Fiscal</h3>
-        <p>Posez vos questions fiscales (immatriculation, ACF, TVA, DSF…) et obtenez une réponse claire, sourcée sur la réglementation camerounaise.</p>
-        <a class="btn btn-primary" href="https://assistant-fiscal-jacz5t8zthjnfxlpyfsi7s.streamlit.app/" target="_blank" rel="noopener">Ouvrir l'assistant →</a>
+        <p>Un assistant qui répond à vos questions fiscales (immatriculation, ACF, TVA, DSF…) de façon claire et sourcée sur la réglementation camerounaise. Accès personnalisé, sur simple demande.</p>
+        <a class="btn btn-primary" href="https://wa.me/237678697836?text=Bonjour%20ETS%20ASAD%2C%20je%20souhaite%20acc%C3%A9der%20%C3%A0%20l%27Assistant%20Fiscal." target="_blank" rel="noopener">Demander un accès →</a>
       </div>
     </div>
   </div>
@@ -210,7 +210,7 @@
     </div>
     <div class="why">
       <div class="item"><div class="ico">💻</div><div><h3>Spécialiste des plateformes DGI</h3><p>Harmony 2, Fiscalis, GOVIN : on connaît les procédures réelles, pas la théorie. Quand la DGI change ses outils, on suit.</p></div></div>
-      <div class="item"><div class="ico">🎓</div><div><h3>Profil hybride rare</h3><p>Informatique + fiscalité de terrain, et une formation aux procédures de la DGI. Un pont entre la technique et le métier.</p></div></div>
+      <div class="item"><div class="ico">🎓</div><div><h3>Profil hybride rare</h3><p>Informatique + fiscalité de terrain, et une formation reçue au centre des impôts. Nous connaissons les plateformes de la DGI de l'intérieur, pas seulement en théorie.</p></div></div>
       <div class="item"><div class="ico">🌍</div><div><h3>À distance, partout au Cameroun</h3><p>Grâce à la dématérialisation, vous n'avez pas besoin d'être à Maroua. On traite votre dossier où que vous soyez.</p></div></div>
       <div class="item"><div class="ico">🤝</div><div><h3>Transparent, sans mauvaise surprise</h3><p>On vous dit la vérité sur votre situation avant de lancer, un devis clair, et on vous accompagne jusqu'au bout de la démarche.</p></div></div>
     </div>
@@ -229,7 +229,7 @@
       <div class="n"><span class="meta">Plateformes</span><h3>Harmony 2 : ce qui marche, ce qui ne marche pas encore</h3><p>La DGI étend Harmony 2 à l'immatriculation et à la déclaration, mais tout n'est pas encore opérationnel de bout en bout. On vous dit où on en est réellement avant de lancer une démarche.</p></div>
       <div class="n"><span class="meta">Loi de finances 2027</span><h3>Ce qui change cette année</h3><p>Barème de l'IGS revu, évolution de certaines exonérations, règles sur la facturation électronique. On fait le tri entre les rumeurs et ce qui s'applique vraiment à vous.</p></div>
       <div class="n"><span class="meta">ACF</span><h3>Anticiper l'expiration des 3 mois</h3><p>Votre attestation de conformité n'est valable que 3 mois. On met en place un suivi pour que vous ne soyez jamais pris au dépourvu avant un marché ou un paiement.</p></div>
-      <div class="n"><span class="meta">GOVIN</span><h3>La plateforme de la DSF et des particuliers</h3><p>La télédéclaration de la DSF et des déclarations des particuliers passe désormais par GOVIN. On maîtrise la procédure de bout en bout.</p></div>
+      <div class="n"><span class="meta">Votre régime</span><h3>IGS ou régime du réel : où vous situez-vous ?</h3><p>Le seuil de 50 millions de chiffre d'affaires détermine votre régime et vos obligations. Faites le point en un clic avec notre calculateur, puis on vous accompagne.</p></div>
       <div class="n"><span class="meta">Échéances</span><h3>Le calendrier à ne pas rater</h3><p>IGS, TVA, acomptes, DSF : chaque échéance manquée, ce sont des pénalités. On tient votre calendrier fiscal et on dépose à temps.</p></div>
       <div class="n"><span class="meta">Mise en conformité</span><h3>Régulariser avant la taxation d'office</h3><p>Retard de déclarations, relance de la DGI, taxation d'office qui menace ? On fait le point sur votre situation réelle et on régularise dans les règles.</p></div>
     </div>
